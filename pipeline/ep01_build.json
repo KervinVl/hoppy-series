@@ -1,0 +1,10 @@
+{"out":"/home/claude/build/ep01","src":{"n2":"/home/claude/ep01/n2.wav","h3":"/home/claude/ep01/h3.wav","h2":"/home/claude/ep01/h2.wav"},"receipt":[3,5],
+"lines":[
+{"who":"N","src":"n2","c0":0.10,"c1":4.12,"cam":"Cam_med","arm":"hands","expr":"hopeful","cap":"Hoppy. One guy on the fifty\ndollar plan loves our app."},
+{"who":"H","src":"h3","c0":0.33,"c1":1.50,"cap":"I know him."},
+{"who":"N","src":"n2","c0":4.12,"c1":7.50,"cam":"Cam_cu","expr":"hopeful","cap":"He says it changed his life!\nHe made a movie with it."},
+{"who":"H","src":"h3","c0":1.70,"c1":3.25,"cap":"Eleven movies."},
+{"who":"N","src":"n2","c0":7.54,"c1":12.12,"cam":"Cam_low","expr":"panic","expr2":"side_eye","expr2_at":1.35,"cap":"Eleven?! ...Okay. Okay. What\ndoes eleven movies cost us?"},
+{"who":"H","src":"h2","c0":0.18,"c1":4.08,"gap":0.55,"cap":"Five thousand seven hundred\nsixty dollars."},
+{"who":"N","src":"n2","c0":12.12,"c1":16.16,"cam":"Cam_cu","arm":"hands","expr":"panic","cap":"Five thousand! He pays fifty!\nCan we refund ourselves?"},
+{"who":"H","src":"h3","c0":3.46,"c1":4.56,"gap":0.65,"cap":"No button for that."}]}
