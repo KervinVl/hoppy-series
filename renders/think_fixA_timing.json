@@ -1,0 +1,7 @@
+{
+  "shards": 20,
+  "frames": 330,
+  "core_seconds": 3138.1,
+  "per_frame_avg": 9.50939393939394,
+  "slowest_shard_seconds": 224.6
+}
